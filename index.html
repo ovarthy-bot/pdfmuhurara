@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; img-src 'none'; frame-src 'none'; form-action 'none'">
+<title>PDF Arama</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>PDF Dosya Arama</h1>
+  <div class="bar">
+    <button id="pick">Klasör seç ve indeksle</button>
+    <button id="rescan" class="sec" style="display:none">Yeniden tara</button>
+    <button id="sub" class="sec" style="display:none">Alt klasörü yenile</button>
+    <button id="listbtn" class="sec">Listeden içe aktar</button>
+    <button id="exportbtn" class="sec" style="display:none">İndeksi dosyaya kaydet</button>
+    <button id="importbtn" class="sec">İndeksi dosyadan yükle</button>
+    <button id="stop" class="stop" style="display:none">Taramayı durdur</button>
+  </div>
+  <div class="bar">
+    <button id="dbcreate" class="sec">Veritabanı dosyası oluştur</button>
+    <button id="dbopen" class="sec">Veritabanı dosyası aç</button>
+    <button id="dbload" style="display:none">Kayıtlı veritabanını yükle</button>
+    <button id="dbadd" style="display:none">Yeni dosyaları ekle</button>
+    <button id="dbaddsub" class="sec" style="display:none">Alt klasörden yenileri ekle</button>
+  </div>
+  <div class="prefixrow"><label for="prefix">Ağ yolu öneki</label><input type="text" id="prefix" placeholder="\\marmara\_Applications\THYARCH\DMS\" spellcheck="false"></div>
+  <input type="search" id="q" placeholder="Dosya adının bir kısmını yazın…" autocomplete="off">
+  <div id="status">Başlamak için bir klasör seçin (Chrome/Edge). Alt klasörler dahil tüm PDF dosya adları indekslenir; tarama sürerken arama yapabilirsiniz.</div>
+  <div id="info"></div>
+  <ul id="list"></ul>
+  <input type="file" id="listfile" accept=".txt,.csv,.lst" style="display:none">
+  <input type="file" id="idxfile" accept=".pdfidx" style="display:none">
+</div>
+<script src="app.js"></script>
+</body>
+</html>
